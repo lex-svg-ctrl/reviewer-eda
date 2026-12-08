@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="A focused study guide and practice quiz for Engineering Data Analysis.">
+    <title>EDA Review Desk | Engineering Data Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="#overview" data-view="overview" aria-label="EDA Review Desk home">
+        <span class="brand-mark">EDA</span>
+        <span class="brand-copy"><strong>Review Desk</strong><small>INTEGRATIVE COURSE 2</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="course-label">ENGINEERING DATA ANALYSIS</span>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      </div>
+    </header>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+        <div class="sidebar-label">YOUR REVIEW</div>
+        <nav class="side-nav">
+          <a class="nav-link active" href="#overview" data-view="overview"><span class="nav-icon">⌂</span>Overview</a>
+          <a class="nav-link" href="#study" data-view="study"><span class="nav-icon">▤</span>Study notes</a>
+          <a class="nav-link" href="#practice" data-view="practice"><span class="nav-icon">✓</span>Question bank<span class="nav-count">31</span></a>
+        </nav>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-label">QUICK REFERENCE</div>
+        <nav class="side-nav topic-nav" aria-label="Study topics">
+          <a href="#study" data-topic="foundations"><span class="topic-dot dot-blue"></span>Statistics basics</a>
+          <a href="#study" data-topic="center"><span class="topic-dot dot-violet"></span>Central tendency</a>
+          <a href="#study" data-topic="variation"><span class="topic-dot dot-orange"></span>Variation &amp; shape</a>
+          <a href="#study" data-topic="data"><span class="topic-dot dot-green"></span>Data &amp; measurement</a>
+          <a href="#study" data-topic="sampling"><span class="topic-dot dot-pink"></span>Sampling</a>
+          <a href="#study" data-topic="correlation"><span class="topic-dot dot-cyan"></span>Correlation &amp; regression</a>
+          <a href="#study" data-topic="hypothesis"><span class="topic-dot dot-red"></span>Hypothesis testing</a>
+        </nav>
+        <div class="sidebar-note">
+          <span class="note-icon">✳</span>
+          <p><strong>Study tip</strong><br>Try a question before opening its explanation. Small retrieval sessions help concepts stick.</p>
+        </div>
+        <div class="sidebar-credit">Study companion based on your<br>Engineering Data Analysis handout.</div>
+      </aside>
+
+      <main id="main">
+        <section class="view active-view" id="overview" aria-labelledby="welcome-title">
+          <div class="welcome-row">
+            <div>
+              <p class="eyebrow">POLYTECHNIC UNIVERSITY OF THE PHILIPPINES · MANILA</p>
+              <h1 id="welcome-title">Make the numbers<br><span>make sense.</span></h1>
+              <p class="welcome-copy">A clear, practical companion for your Engineering Data Analysis review. Learn the ideas, recall the formulas, then test what you know.</p>
+              <a class="button button-dark" href="#practice" data-view="practice">Start practicing <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-illustration" aria-hidden="true">
+              <div class="chart-card">
+                <div class="chart-caption"><span>DATA IN CONTEXT</span><span class="chart-dots">•••</span></div>
+                <div class="chart-value">A little progress,<br><strong>every day.</strong></div>
+                <svg viewBox="0 0 360 128" role="img" aria-label="Decorative rising study progress chart">
+                  <path class="chart-grid" d="M0 24H360M0 64H360M0 104H360"></path>
+                  <path class="chart-area" d="M0 109 C38 106 40 77 78 82 S123 92 155 66 S205 72 235 47 S279 61 310 31 S339 38 360 11 L360 128 L0 128Z"></path>
+                  <path class="chart-line" d="M0 109 C38 106 40 77 78 82 S123 92 155 66 S205 72 235 47 S279 61 310 31 S339 38 360 11"></path>
+                  <circle cx="310" cy="31" r="5"></circle>
+                </svg>
+                <div class="chart-footer"><span>FOUNDATIONS</span><span>FORMULAS</span><span>APPLICATION</span></div>
+              </div>
+              <div class="floating-chip"><span>✦</span> One concept at a time</div>
+            </div>
+          </div>
+
+          <div class="section-heading">
+            <div><p class="eyebrow">YOUR STUDY SPACE</p><h2>Pick up where you are</h2></div>
+            <a class="text-link" href="#study" data-view="study">Explore all notes <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="stats-grid" aria-label="Review progress">
+            <article class="stat-card">
+              <div class="stat-icon icon-lilac">▤</div><div class="stat-label">TOPICS TO REVIEW</div>
+              <div class="stat-value">7 <span>core areas</span></div><div class="stat-foot">From data basics to hypothesis tests</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon icon-peach">✓</div><div class="stat-label">PRACTICE QUESTIONS</div>
+              <div class="stat-value">31 <span>questions</span></div><div class="stat-foot">Multiple choice with worked notes</div>
+            </article>
+            <article class="stat-card progress-stat">
+              <div class="stat-icon icon-mint">↗</div><div class="stat-label">YOUR ATTEMPTS</div>
+              <div class="stat-value"><span id="attempt-count">0</span><span> answered</span></div>
+              <div class="progress-track"><span id="progress-bar"></span></div>
+              <div class="stat-foot"><span id="progress-label">A fresh start is a good start.</span></div>
+            </article>
+          </div>
+
+          <div class="section-heading topics-heading">
+            <div><p class="eyebrow">THE BIG PICTURE</p><h2>Review by topic</h2></div>
+          </div>
+          <div class="topic-cards">
+            <a class="topic-card" href="#study" data-topic="center"><span class="topic-card-icon icon-lilac">μ</span><span class="topic-card-title">Central tendency</span><span class="topic-card-copy">Mean, median, mode</span><span class="topic-card-arrow">↗</span></a>
+            <a class="topic-card" href="#study" data-topic="variation"><span class="topic-card-icon icon-peach">σ</span><span class="topic-card-title">Variation &amp; shape</span><span class="topic-card-copy">Spread, z-scores, skew</span><span class="topic-card-arrow">↗</span></a>
+            <a class="topic-card" href="#study" data-topic="data"><span class="topic-card-icon icon-mint">◫</span><span class="topic-card-title">Data &amp; measurement</span><span class="topic-card-copy">Data types and scales</span><span class="topic-card-arrow">↗</span></a>
+            <a class="topic-card" href="#study" data-topic="correlation"><span class="topic-card-icon icon-blue">↗</span><span class="topic-card-title">Correlation &amp; regression</span><span class="topic-card-copy">Relationships and prediction</span><span class="topic-card-arrow">↗</span></a>
+          </div>
+          <div class="source-note"><span>ⓘ</span><span>Built as a study companion from the supplied Engineering Data Analysis handout. Where a source question appears inconsistent, the answer note calls it out.</span></div>
+        </section>
+
+        <section class="view" id="study" aria-labelledby="study-title" hidden>
+          <div class="page-heading">
+            <p class="eyebrow">CONCEPTS &amp; FORMULAS</p>
+            <h1 id="study-title">Study notes</h1>
+            <p>A compact guide to the ideas behind the practice set. Choose a topic to jump to its notes.</p>
+          </div>
+          <div class="study-layout">
+            <nav class="study-index" aria-label="Study notes contents">
+              <a href="#foundations">Statistics basics</a><a href="#center">Central tendency</a>
+              <a href="#variation">Variation &amp; shape</a><a href="#data">Data &amp; measurement</a>
+              <a href="#sampling">Sampling</a><a href="#correlation">Correlation &amp; regression</a>
+              <a href="#hypothesis">Hypothesis testing</a>
+            </nav>
+            <div class="notes-content">
+              <article class="note-section" id="foundations">
+                <p class="eyebrow">01 · THE BIG PICTURE</p><h2>Statistics basics</h2>
+                <p><strong>Statistics</strong> is the collection, organization, analysis, interpretation, and presentation of data.</p>
+                <div class="definition-grid">
+                  <div class="definition-card"><span class="mini-label">DESCRIBE</span><h3>Descriptive statistics</h3><p>Summarize and present the data you observed, using measures of center and spread.</p></div>
+                  <div class="definition-card"><span class="mini-label">GENERALIZE</span><h3>Inferential statistics</h3><p>Use information from a sample to draw conclusions about a larger population.</p></div>
+                </div>
+                <div class="callout"><strong>Population</strong> is the whole group you want to understand. A <strong>sample</strong> is the smaller group you collect data from.</div>
+              </article>
+              <article class="note-section" id="center">
+                <p class="eyebrow">02 · FIND THE CENTER</p><h2>Measures of central tendency</h2>
+                <p>These measures describe a typical or central value. Sort the data before finding the median.</p>
+                <div class="formula-list">
+                  <div class="formula-row"><span class="formula-symbol">x̄</span><div><h3>Mean</h3><p>Add all values and divide by the number of values.</p></div><code>x̄ = Σxᵢ / n</code></div>
+                  <div class="formula-row"><span class="formula-symbol">M</span><div><h3>Median</h3><p>The middle value of sorted data. For an even count, average the two middle values.</p></div><code>middle position = (n + 1) / 2</code></div>
+                  <div class="formula-row"><span class="formula-symbol">Mo</span><div><h3>Mode</h3><p>The most frequent value. A set can have one, two, or several modes—or none.</p></div><code>highest frequency</code></div>
+                </div>
+              </article>
+              <article class="note-section" id="variation">
+                <p class="eyebrow">03 · MEASURE THE SPREAD</p><h2>Variation &amp; distribution shape</h2>
+                <div class="formula-list">
+                  <div class="formula-row"><span class="formula-symbol">R</span><div><h3>Range</h3><p>Difference between the largest and smallest value.</p></div><code>max − min</code></div>
+                  <div class="formula-row"><span class="formula-symbol">s²</span><div><h3>Sample variance</h3><p>Average squared distance from the sample mean, using n − 1 in the denominator.</p></div><code>s² = Σ(x − x̄)² / (n − 1)</code></div>
+                  <div class="formula-row"><span class="formula-symbol">s</span><div><h3>Sample standard deviation</h3><p>Square root of the sample variance; expressed in the original data units.</p></div><code>s = √s²</code></div>
+                  <div class="formula-row"><span class="formula-symbol">z</span><div><h3>Z-score</h3><p>How many standard deviations a value is from the mean.</p></div><code>z = (x − μ) / σ</code></div>
+                  <div class="formula-row"><span class="formula-symbol">Sk</span><div><h3>Pearson skewness</h3><p>A common coefficient based on mean, median, and standard deviation.</p></div><code>Sk = 3(x̄ − median) / SD</code></div>
+                </div>
+                <div class="callout">A <strong>right-skewed</strong> distribution has a long right tail; typically mean &gt; median &gt; mode. A <strong>left-skewed</strong> distribution typically has mean &lt; median &lt; mode. Outliers affect the mean and standard deviation.</div>
+              </article>
+              <article class="note-section" id="data">
+                <p class="eyebrow">04 · WHAT KIND OF DATA?</p><h2>Data &amp; levels of measurement</h2>
+                <div class="definition-grid">
+                  <div class="definition-card"><span class="mini-label">CATEGORIES</span><h3>Qualitative</h3><p>Describes categories or attributes rather than a measured amount.</p></div>
+                  <div class="definition-card"><span class="mini-label">COUNTS &amp; MEASURES</span><h3>Quantitative</h3><p>Numerical values. Discrete data are countable; continuous data can take values across a range.</p></div>
+                </div>
+                <div class="scale-table">
+                  <div><strong>Nominal</strong><span>Categories only; no order.</span><em>Examples: labels, colors</em></div>
+                  <div><strong>Ordinal</strong><span>Categories with an order.</span><em>Examples: rankings</em></div>
+                  <div><strong>Interval</strong><span>Ordered, equal intervals; no true zero.</span><em>Example: temperature in °C</em></div>
+                  <div><strong>Ratio</strong><span>Equal intervals and a meaningful zero.</span><em>Examples: length, weight</em></div>
+                </div>
+                <p class="small-note"><strong>Primary data</strong> are gathered directly by the researcher. <strong>Secondary data</strong> were collected by someone else.</p>
+              </article>
+              <article class="note-section" id="sampling">
+                <p class="eyebrow">05 · SELECTING OBSERVATIONS</p><h2>Sampling</h2>
+                <div class="sampling-list">
+                  <div><span class="sampling-number">01</span><p><strong>Simple random</strong><br>Each eligible sample of a given size has an equal chance of selection.</p></div>
+                  <div><span class="sampling-number">02</span><p><strong>Stratified random</strong><br>Divide the population into strata, then sample from each group.</p></div>
+                  <div><span class="sampling-number">03</span><p><strong>Systematic</strong><br>Choose a random start, then select every nth item.</p></div>
+                  <div><span class="sampling-number">04</span><p><strong>Convenience</strong><br>Select participants who are readily available.</p></div>
+                </div>
+              </article>
+              <article class="note-section" id="correlation">
+                <p class="eyebrow">06 · RELATIONSHIPS &amp; PREDICTION</p><h2>Correlation &amp; regression</h2>
+                <p><strong>Correlation</strong> describes the direction and strength of association between variables. Positive means they tend to move together; negative means they tend to move in opposite directions. The correlation coefficient r is between −1 and 1.</p>
+                <div class="callout callout-warm"><strong>Correlation does not prove causation.</strong> An observed relationship alone does not establish that one variable causes the other.</div>
+                <div class="formula-row regression-formula"><span class="formula-symbol">ŷ</span><div><h3>Regression line</h3><p>Models or predicts a response y from an explanatory variable x.</p></div><code>ŷ = a + bx</code></div>
+                <p class="small-note">The slope b is the predicted change in y for a one-unit increase in x. With multiple variables, a relationship between two can be studied while holding others constant (partial correlation).</p>
+              </article>
+              <article class="note-section" id="hypothesis">
+                <p class="eyebrow">07 · TEST A CLAIM</p><h2>Hypothesis testing</h2>
+                <ol class="steps-list"><li>State the null and alternative hypotheses.</li><li>Choose a significance level α.</li><li>Select an appropriate test statistic.</li><li>Set the decision rule or critical region.</li><li>Calculate the statistic and compare it with the rule.</li><li>State the conclusion in the context of the question.</li></ol>
+                <div class="definition-grid">
+                  <div class="definition-card"><span class="mini-label">TYPE I ERROR</span><h3>False positive</h3><p>Rejecting a null hypothesis that is actually true.</p></div>
+                  <div class="definition-card"><span class="mini-label">TYPE II ERROR</span><h3>False negative</h3><p>Failing to reject a null hypothesis that is actually false.</p></div>
+                </div>
+                <div class="callout"><strong>Careful with the wording:</strong> conclusions are usually “reject H₀” or “fail to reject H₀”—not “accept H₀.” Match the test statistic and critical value to the same distribution and assumptions.</div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="practice" aria-labelledby="practice-title" hidden>
+          <div class="page-heading practice-heading">
+            <div><p class="eyebrow">RECALL · APPLY · CHECK</p><h1 id="practice-title">Question bank</h1><p>Work through the 31 questions from the handout. Your attempts stay on this device.</p></div>
+            <div class="score-pill"><span class="score-dot"></span><span id="score-label">0 correct</span></div>
+          </div>
+          <div class="practice-toolbar">
+            <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="question-search" type="search" placeholder="Find a question or topic" aria-label="Search questions"></label>
+            <label class="filter-label" for="topic-filter">TOPIC</label>
+            <select id="topic-filter" aria-label="Filter questions by topic"><option value="all">All topics</option></select>
+            <button class="reset-button" type="button" id="reset-progress">Reset answers</button>
+          </div>
+          <div class="practice-layout">
+            <aside class="question-list-panel" aria-label="Questions">
+              <div class="list-heading"><span>QUESTIONS</span><span id="list-count">31</span></div>
+              <div id="question-list" class="question-list"></div>
+            </aside>
+            <article class="question-panel" id="question-panel">
+              <div class="question-meta"><span class="question-number" id="question-number">QUESTION 01</span><span class="question-topic" id="question-topic"></span></div>
+              <h2 id="question-prompt"></h2>
+              <div id="question-options" class="question-options" role="group" aria-labelledby="question-prompt"></div>
+              <div id="answer-feedback" class="answer-feedback" aria-live="polite" hidden></div>
+              <div class="question-actions"><button class="button button-dark" type="button" id="check-answer" disabled>Check answer <span aria-hidden="true">→</span></button><button class="next-button" type="button" id="next-question">Next question <span aria-hidden="true">→</span></button></div>
+            </article>
+          </div>
+          <p class="practice-footnote">Answer key and explanations are study aids derived from the supplied handout. Question 30 has no matching answer among the printed options; see its note.</p>
+        </section>
+        <footer class="footer"><span>ENGINEERING DATA ANALYSIS · STUDY COMPANION</span><span>Made for focused review <span class="footer-star">✳</span></span></footer>
+      </main>
+    </div>
+  </body>
+</html>
